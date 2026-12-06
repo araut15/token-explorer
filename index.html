@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; manifest-src 'self'">
-<meta name="theme-color" content="#0A0E13">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="claude:viewport-fit-sides" content="cover">
 <title>Token Explorer</title>
@@ -151,22 +150,6 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8p
   .party .name { font-size: 14px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
-
-/* Payments, Decoded theme: dark ledger ink with electric blue */
-:root {
-  --bg: #0A0E13 !important; --surface: #111821 !important; --ink: #E6EDF5 !important;
-  --muted: #8D9BAE !important; --rule: #1F2B3A !important;
-  --accent: #2E8FFF !important; --accent-soft: #10233A !important;
-  --bad: #FF7A66 !important; --bad-soft: #2A1512 !important; --debit: #FF7A66 !important; --debit-soft: #2A1512 !important;
-  --good: #3DD68C !important; --good-soft: #0F2A1E !important; --credit: #3DD68C !important; --credit-soft: #0F2A1E !important;
-  --warn: #F2B84B !important; --warn-soft: #2B2211 !important; --held: #F2B84B !important; --held-soft: #2B2211 !important;
-  color-scheme: dark !important;
-}
-body {
-  background-color: var(--bg);
-  background-image: repeating-linear-gradient(to bottom, transparent 0 31px, rgba(46, 143, 255, 0.05) 31px 32px);
-}
-::selection { background: rgba(46, 143, 255, 0.35); color: var(--ink); }
 </style>
 </head>
 <body>
